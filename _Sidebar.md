@@ -7,6 +7,8 @@
 - 3D : https://3d-avatar-diffusion.microsoft.com/
 - Robot : https://palm-e.github.io/
 - Custom : https://cloud.google.com/vertex-ai
+## useful things
+- https://www.chatpdf.com/
 ## news
 ### [‘보조인가 대체인가?’ 마케팅, 이커머스, 미디어의 생성AI 서비스 사례들](https://youtu.be/ZEzN0oQuEWA)
 ## ChatGPT Extension
