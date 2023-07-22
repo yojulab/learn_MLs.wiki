@@ -1,3 +1,4 @@
+- refer : [youtube-[실무] Python 활용 제조/공정 실무 데이터 마이닝 (기계학습)](https://youtube.com/playlist?list=PLhdHuKlSngGzqelaQv7byMNLhtqqqeNqO)
 ## 논문 서치 -> 학회지
 - ieee 
 - acm -> computing surveys
