@@ -1,9 +1,4 @@
 ![https://modulabs.co.kr/blog/machine-learning/](https://modulabs.co.kr/wp-content/uploads/2022/09/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5_%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D_%EB%94%A5%EB%9F%AC%EB%8B%9D-1024x632.png)
-## 논문 서치 -> 학회지
-- ieee 
-- acm -> computing surveys
-- 한국정보과학회 -> 학회지
-- 정보처리학회 -> 학회지
 
 ## Debiasing, Uncertainty, and Robustness는 모두 인공지능 분야에서 중요한 개념들입니다.
 
