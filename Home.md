@@ -1,3 +1,5 @@
+Latest News : [챗GPT가 불러온 변화, 차세대 AI 대세는 AI 풀스택? [북툰 과학다큐]](https://youtu.be/Fo-6BWKeerw?si=GQyBQRlV9jxp9fbL)
+
 ![https://modulabs.co.kr/blog/machine-learning/](https://modulabs.co.kr/wp-content/uploads/2022/09/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5_%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D_%EB%94%A5%EB%9F%AC%EB%8B%9D-1024x632.png)
 
 ## 인공지능 분야 중요한 개념
