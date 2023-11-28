@@ -9,3 +9,5 @@
 - Custom : https://cloud.google.com/vertex-ai
 ### Community
 - [AI - huggingface](https://huggingface.co/)
+### Useful
+- [YouTube summary](https://traw.ai/)
