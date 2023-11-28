@@ -10,4 +10,4 @@
 ### Community
 - [AI - huggingface](https://huggingface.co/)
 ### Useful
-- [YouTube summary](https://traw.ai/)
+- YouTube summary : https://traw.ai/, https://lilys.ai/
