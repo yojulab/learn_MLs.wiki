@@ -1,3 +1,4 @@
+## 지도 학습 vs 비지도 학습 vs 자기지도 학습 vs 강화 학습
 ![https://live.lge.co.kr/live_with_ai_01/](https://live.lge.co.kr/wp-content/uploads/2020/06/AI%EC%9A%A9%EC%96%B4%EC%82%AC%EC%A0%84_03.jpg)
 
 ## 인공지능 중요 개념
