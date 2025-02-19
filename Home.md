@@ -1,7 +1,6 @@
-![https://modulabs.co.kr/blog/machine-learning/](https://modulabs.co.kr/wp-content/uploads/2022/09/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5_%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D_%EB%94%A5%EB%9F%AC%EB%8B%9D-1024x632.png)
+![https://live.lge.co.kr/live_with_ai_01/](https://live.lge.co.kr/wp-content/uploads/2020/06/AI%EC%9A%A9%EC%96%B4%EC%82%AC%EC%A0%84_03.jpg)
 
-## 인공지능 분야 중요 개념
-
+## 인공지능 중요 개념
 ### Debiasing : 인공지능 편향성(bias) 제거
 - 예를 들어, 학습하는 데이터에는 인종, 성별, 출신 등과 같은 다양한 요소들이 포함될 수 있으며, 이러한 데이터가 특정 인구 집단에 대한 편견을 가지게 됨. 따라서 이러한 편향성을 제거하고 공정한 의사결정을 돕기 위한 기술.
 
